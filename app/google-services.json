@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18059940641",
+    "project_id": "fir-app-23125",
+    "storage_bucket": "fir-app-23125.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18059940641:android:4c7033666b9de85e8c2460",
+        "android_client_info": {
+          "package_name": "lk.javainstitute.bouncehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7Wa6adRJ986KID-ClvFQ3KXSOJ13UEYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
